@@ -1,12 +1,16 @@
+- [Tigon: A Distributed Database for a CXL Pod (extended version)](papers/tocs-final.pdf)
+  Yibo Huang, Haowei Chen, Newton Ni, Yan Sun, Nam Sung Kim, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+  **ACM Transactions on Computer Systems 2026**
+
 - [Rewinding the Fold: Making Stateful Computations Retractable](#)
-  Ziteng Wang, Linux Zheng, **Dixin Tang**, Isil Dillig
+  Ziteng Wang, Linus Zheng, **Dixin Tang**, Isil Dillig
   **POPL 2027**
 
 - [Optimal Predicate Pushdown Synthesis](#)
   Robert Zhang, Eric Hayden Campbell, **Dixin Tang**, Isil Dillig
   **PLDI 2026**
 
-- [Homomorphism Calculus for User-Defined Aggregations](paper/INK.pdf)
+- [Homomorphism Calculus for User-Defined Aggregations](papers/INK.pdf)
   Ziteng Wang, Ruijie Fang, Linus Zheng, **Dixin Tang**, Isil Dillig
   **OOPSLA 2025**
 
@@ -14,7 +18,7 @@
   **Dixin Tang**, Alan Fekete, Indranil Gupta, Aditya G. Parameswaran
   **VLDBJ 2025** (The **"Best of VLDB 2023"** special issue of VLDB Journal)
 
-- [Tigon: A Distributed Database for a CXL Pod](paper/tigon-osdi25.pdf)
+- [Tigon: A Distributed Database for a CXL Pod](papers/tigon-osdi25.pdf)
   Yibo Huang, Haowei Chen, Newton Ni, Yan Sun, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
   **OSDI 2025** ([Code](https://github.com/ut-datasys/tigon))
 
@@ -22,7 +26,7 @@
   Zhiting Zhu, Zhipeng Jia, Newton Ni, **Dixin Tang**, Emmett Witchel
   **EuroSys 2025**
 
-- [Pasha: An Efficient, Scalable Database Architecture for CXL Pods](paper/Pasha-CIDR25.pdf)
+- [Pasha: An Efficient, Scalable Database Architecture for CXL Pods](papers/Pasha-CIDR25.pdf)
   Yibo Huang, Newton Ni, Vijay Chidambaram, Emmett Witchel, **Dixin Tang**
   **CIDR 2025**
 
@@ -30,15 +34,15 @@
   Joshua Wu, **Dixin Tang**, Nithin Chalapathi, Tristan Chambers, Julie Ciccolini, Cheryl Phillips, Lisa Pickoff-White, Aditya G. Parameswaran
   **VLDB 2024, Industrial Track**
 
-- [Visualizing Spreadsheet Formula Graphs Compactly](paper/TACO-Lens.pdf)
+- [Visualizing Spreadsheet Formula Graphs Compactly](papers/TACO-Lens.pdf)
   Fanchao Chen, **Dixin Tang**, Haotian Li, Aditya G. Parameswaran
   **VLDB 2023, Demo** ([Code](https://github.com/taco-org/tacolens))
 
-- [Efficient and Compact Spreadsheet Formula Graphs](paper/TACO-TR.pdf)
+- [Efficient and Compact Spreadsheet Formula Graphs](papers/TACO-TR.pdf)
   **Dixin Tang**, Fanchao Chen, Christopher De Leon, Tana Wattanawaroon, Jeaseok Yun, Srinivasan Seshadri, Aditya G. Parameswaran
   **ICDE 2023** ([Talk Video](https://youtu.be/q3KAgUQYb8s), [Code](https://github.com/taco-org/taco))
 
-- [Transactional Panorama: A Conceptual Framework for User Perception in Analytical Visual Interfaces](paper/TP-TR.pdf)
+- [Transactional Panorama: A Conceptual Framework for User Perception in Analytical Visual Interfaces](papers/TP-TR.pdf)
   **Dixin Tang**, Alan Fekete, Indranil Gupta, Aditya G. Parameswaran
   **VLDB 2023** (**"Best of VLDB 2023"**)
 
@@ -66,7 +70,7 @@
   **Dixin Tang**, Zechao Shang, Aaron J. Elmore, Sanjay Krishnan, Michael J. Franklin
   **VLDB 2020, Demo** ([Talk Video](https://youtu.be/WXIhjibxO-s))
 
-- [Thrifty Query Execution via Incrementability](paper/InQP.pdf)
+- [Thrifty Query Execution via Incrementability](papers/InQP.pdf)
   **Dixin Tang**, Zechao Shang, Aaron J. Elmore, Sanjay Krishnan, Michael J. Franklin
   **SIGMOD 2020** ([Talk Video](https://youtu.be/wTQAzEfqgPA))
 

@@ -1,3 +1,4 @@
+- 2026-12: The extended version of our paper "Tigon: A Distributed Database for a CXL Pod" is accepted by ACM Transactions on Computer Systems (TOCS).
 - 2026-11: Our paper "Rewinding the Fold: Making Stateful Computations Retractable" is accepted by POPL'27.
 - 2026-11: I gave a talk, "AgentDS: A Practical Data System for AI Agents", at the [Joint LDOS and InfraAI Symposium](https://cvent.utexas.edu/event/28c02df2-fb65-4fd5-9ef5-2e338d10be08/summary).
 - 2026-04: Our paper "Optimal Predicate Pushdown Synthesis" is accepted by PLDI'26.

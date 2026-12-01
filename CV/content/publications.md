@@ -1,4 +1,7 @@
-- Rewinding the Fold: Making Stateful Computations Retractable | Ziteng Wang, Linux Zheng, **Dixin Tang**, Isil Dillig
+- Tigon: A Distributed Database for a CXL Pod (extended version) | Yibo Huang, Haowei Chen, Newton Ni, Yan Sun, Nam Sung Kim, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+  **ACM Transactions on Computer Systems 2026**
+
+- Rewinding the Fold: Making Stateful Computations Retractable | Ziteng Wang, Linus Zheng, **Dixin Tang**, Isil Dillig
   **POPL 2027**
 
 - Optimal Predicate Pushdown Synthesis | Robert Zhang, Eric Hayden Campbell, **Dixin Tang**, Isil Dillig
