@@ -7,4 +7,5 @@
 - Ziteng Wang (co-advised with Prof. Dillig)
 
 ### Undergraduate and Master’s Students
+- Eric Peng
 - Yingfei Tang
