@@ -227,6 +227,7 @@ function renderInline(value) {
   text = text.replace(/\*([^*]+)\*/g, '\\textit{$1}');
   text = text.replace(/`([^`]+)`/g, '\\texttt{\\small $1}');
   text = text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '\\href{$2}{$1}');
+  text = text.replace(/<u>(.+?)<\/u>/g, '\\uline{$1}');
 
   for (const { token, character } of escapes) {
     text = text.replaceAll(token, escapeTex(character));

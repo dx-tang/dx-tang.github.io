@@ -82,17 +82,19 @@
         innerHtml += section.appendHtml;
       }
 
-      htmlParts.push(renderSection(section.title, innerHtml));
+      htmlParts.push(renderSection(section.title, innerHtml, section.titleNoteHtml));
     }
 
     target.innerHTML = htmlParts.join("\n");
   }
 
-  function renderSection(title, innerHtml) {
+  function renderSection(title, innerHtml, titleNoteHtml) {
     return (
       '<div class="row" style="margin-top: 10px">' +
       '<div class="col-md-12">' +
-      '<p class="header-font">' + escapeHtml(title) + "</p>" +
+      '<p class="header-font">' + escapeHtml(title) +
+      (titleNoteHtml ? ' <span class="normal-font">' + titleNoteHtml + "</span>" : "") +
+      "</p>" +
       innerHtml +
       "</div>" +
       "</div>"
@@ -257,6 +259,7 @@
     html = html.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
     html = html.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
     html = html.replace(/\*([^*]+)\*/g, "<i>$1</i>");
+    html = html.replace(/&lt;u&gt;(.+?)&lt;\/u&gt;/g, "<u>$1</u>");
 
     escapedTokens.forEach(function (item) {
       html = html.split(item.token).join(item.character);

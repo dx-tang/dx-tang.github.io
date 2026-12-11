@@ -1,25 +1,28 @@
-- Tigon: A Distributed Database for a CXL Pod (extended version) | Yibo Huang, Haowei Chen, Newton Ni, Yan Sun, Nam Sung Kim, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+- Isthmus: Fast Shared CXL Indexes without Inter-Host Cache Coherence | <u>Yibo Huang</u>, Jenny Stinehour, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+  **NSDI 2027**
+
+- Tigon: A Distributed Database for a CXL Pod (extended version) | <u>Yibo Huang</u>, Haowei Chen, Newton Ni, Yan Sun, Nam Sung Kim, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
   **ACM Transactions on Computer Systems 2026**
 
-- Rewinding the Fold: Making Stateful Computations Retractable | Ziteng Wang, Linus Zheng, **Dixin Tang**, Isil Dillig
+- Rewinding the Fold: Making Stateful Computations Retractable | <u>Ziteng Wang</u>, Linus Zheng, **Dixin Tang**, Isil Dillig
   **POPL 2027**
 
 - Optimal Predicate Pushdown Synthesis | Robert Zhang, Eric Hayden Campbell, **Dixin Tang**, Isil Dillig
   **PLDI 2026**
 
-- Homomorphism Calculus for User-Defined Aggregations | Ziteng Wang, Ruijie Fang, Linus Zheng, **Dixin Tang**, Isil Dillig
+- Homomorphism Calculus for User-Defined Aggregations | <u>Ziteng Wang</u>, Ruijie Fang, Linus Zheng, **Dixin Tang**, Isil Dillig
   **OOPSLA 2025**
 
 - Transactional Panorama: A Conceptual Framework for User Perception in Analytical Visual Interfaces (extended version) | **Dixin Tang**, Alan Fekete, Indranil Gupta, Aditya G. Parameswaran
   **VLDBJ 2025** (The **"Best of VLDB 2023"** special issue of VLDB Journal)
 
-- Tigon: A Distributed Database for a CXL Pod | Yibo Huang, Haowei Chen, Newton Ni, Yan Sun, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+- Tigon: A Distributed Database for a CXL Pod | <u>Yibo Huang</u>, Haowei Chen, Newton Ni, Yan Sun, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
   **OSDI 2025**
 
 - Impeller: Stream Processing on Shared Logs | Zhiting Zhu, Zhipeng Jia, Newton Ni, **Dixin Tang**, Emmett Witchel
   **EuroSys 2025**
 
-- Pasha: An Efficient, Scalable Database Architecture for CXL Pods | Yibo Huang, Newton Ni, Vijay Chidambaram, Emmett Witchel, **Dixin Tang**
+- Pasha: An Efficient, Scalable Database Architecture for CXL Pods | <u>Yibo Huang</u>, Newton Ni, Vijay Chidambaram, Emmett Witchel, **Dixin Tang**
   **CIDR 2025**
 
 - Dealing with Acronyms, Abbreviations, and Typos in Real-World Entity Matching | Joshua Wu, **Dixin Tang**, Nithin Chalapathi, Tristan Chambers, Julie Ciccolini, Cheryl Phillips, Lisa Pickoff-White, Aditya G. Parameswaran

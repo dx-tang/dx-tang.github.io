@@ -1,9 +1,13 @@
-- [Tigon: A Distributed Database for a CXL Pod (extended version)](papers/tocs-final.pdf)
-  Yibo Huang, Haowei Chen, Newton Ni, Yan Sun, Nam Sung Kim, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+- [Isthmus: Fast Shared CXL Indexes without Inter-Host Cache Coherence](#)
+  <u>Yibo Huang</u>, Jenny Stinehour, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+  **NSDI 2027**
+
+- [Tigon: A Distributed Database for a CXL Pod (extended version)](https://dl.acm.org/doi/10.1145/3873991)
+  <u>Yibo Huang</u>, Haowei Chen, Newton Ni, Yan Sun, Nam Sung Kim, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
   **ACM Transactions on Computer Systems 2026**
 
 - [Rewinding the Fold: Making Stateful Computations Retractable](#)
-  Ziteng Wang, Linus Zheng, **Dixin Tang**, Isil Dillig
+  <u>Ziteng Wang</u>, Linus Zheng, **Dixin Tang**, Isil Dillig
   **POPL 2027**
 
 - [Optimal Predicate Pushdown Synthesis](#)
@@ -11,7 +15,7 @@
   **PLDI 2026**
 
 - [Homomorphism Calculus for User-Defined Aggregations](papers/INK.pdf)
-  Ziteng Wang, Ruijie Fang, Linus Zheng, **Dixin Tang**, Isil Dillig
+  <u>Ziteng Wang</u>, Ruijie Fang, Linus Zheng, **Dixin Tang**, Isil Dillig
   **OOPSLA 2025**
 
 - [Transactional panorama: a conceptual framework for user perception in analytical visual interfaces (extended version)](https://link.springer.com/article/10.1007/s00778-025-00923-x)
@@ -19,7 +23,7 @@
   **VLDBJ 2025** (The **"Best of VLDB 2023"** special issue of VLDB Journal)
 
 - [Tigon: A Distributed Database for a CXL Pod](papers/tigon-osdi25.pdf)
-  Yibo Huang, Haowei Chen, Newton Ni, Yan Sun, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
+  <u>Yibo Huang</u>, Haowei Chen, Newton Ni, Yan Sun, Vijay Chidambaram, **Dixin Tang**, Emmett Witchel
   **OSDI 2025** ([Code](https://github.com/ut-datasys/tigon))
 
 - [Impeller: Stream Processing on Shared Logs](https://dl.acm.org/doi/10.1145/3689031.3717485)
@@ -27,7 +31,7 @@
   **EuroSys 2025**
 
 - [Pasha: An Efficient, Scalable Database Architecture for CXL Pods](papers/Pasha-CIDR25.pdf)
-  Yibo Huang, Newton Ni, Vijay Chidambaram, Emmett Witchel, **Dixin Tang**
+  <u>Yibo Huang</u>, Newton Ni, Vijay Chidambaram, Emmett Witchel, **Dixin Tang**
   **CIDR 2025**
 
 - [Dealing with Acronyms, Abbreviations, and Typos in Real-World Entity Matching](#)

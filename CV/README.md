@@ -37,4 +37,6 @@ Publications use one bullet per publication. The first line is `title | authors`
   **Conference 2025**
 ```
 
+Wrap the names of advisees in `<u>...</u>` to underline them, in both `CV/content/publications.md` and the website's `content/publications.md`.
+
 Publication numbers are generated automatically in descending order from the total count down to `1`.
